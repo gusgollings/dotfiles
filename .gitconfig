@@ -1,0 +1,17 @@
+[user]
+  name = Gus Gollings
+  email = gus.gollings@gmail.com
+[github]
+  user = gusgollings
+[push]
+  default = simple
+  autoSetupRemote = true
+[color]
+  ui = auto
+[init]
+  defaultBranch = main
+[filter "lfs"]
+  required = true
+  clean = git-lfs clean -- %f
+  smudge = git-lfs smudge -- %f
+  process = git-lfs filter-process

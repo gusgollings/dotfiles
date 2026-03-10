@@ -1,0 +1,26 @@
+format = "$username@$hostname $character"
+right_format = "$directory$git_branch$git_commit$git_state$git_status"
+
+[character]
+success_symbol = "[\\$](green)"
+error_symbol = "[\\$](red)"
+
+[directory]
+style = "bright-black"
+truncation_length = 3
+
+[git_branch]
+style = "blue"
+
+[git_commit]
+style = "yellow"
+only_detached = false
+tag_disabled = true
+commit_hash_length = 7
+
+[git_state]
+style = "bright-black"
+
+[git_status]
+style = "bright-black"
+format = "[$all_status]($style)"

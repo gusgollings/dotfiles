@@ -1,0 +1,6 @@
+[tools]
+erlang = "latest"
+elixir = "latest"
+node = "lts"
+ruby = "latest"
+python = "latest"
