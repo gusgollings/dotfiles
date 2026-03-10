@@ -1,5 +1,6 @@
 brew "git"
 brew "gh"                # GitHub CLI
+brew "gnupg"             # GNUpg
 brew "ripgrep"           # fast grep
 brew "fzf"               # fuzzy finder
 brew "zoxide"            # smart cd

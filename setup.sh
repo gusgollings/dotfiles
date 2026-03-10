@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 set -e
 
 DOTFILES="$HOME/src/dotfiles"
@@ -7,8 +7,8 @@ DOTFILES="$HOME/src/dotfiles"
 if ! command -v brew >/dev/null; then
   echo "Installing Homebrew ..."
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-  eval "$(/opt/homebrew/bin/brew shellenv)"
 fi
+eval "$(brew shellenv)"
 
 # packages
 echo "Installing brew packages ..."
@@ -16,8 +16,8 @@ brew bundle --file="$DOTFILES/Brewfile"
 
 # runtimes
 echo "Installing language runtimes via mise ..."
-eval "$(/opt/homebrew/bin/mise activate bash)"
 ln -sf "$DOTFILES/.mise.toml" ~/.mise.toml
+eval "$(mise activate bash)"
 mise install
 
 # symlinks
@@ -32,6 +32,7 @@ ln -sf "$DOTFILES/starship.toml" ~/.config/starship.toml
 ln -sf "$DOTFILES/.config/zed" ~/.config/zed
 ln -sf "$DOTFILES/.config/gh" ~/.config/gh
 ln -sf "$DOTFILES/.config/ghostty" ~/.config/ghostty
+ln -sf "$DOTFILES/.config/mise" ~/.config/mise
 
 mkdir -p ~/bin
 for f in "$DOTFILES"/bin/*; do
