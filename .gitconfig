@@ -6,6 +6,10 @@
 [push]
   default = simple
   autoSetupRemote = true
+[pull]
+  rebase = true
+[rebase]
+  autoStash = true
 [color]
   ui = auto
 [init]
