@@ -7,6 +7,23 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
-    "theme": "Solarized Dark",
+    "telemetry": {
+        "diagnostics": true,
+        "metrics": false
+    },
+    "icon_theme": {
+        "mode": "light",
+        "light": "Zed (Default)",
+        "dark": "Zed (Default)"
+    },
+    "base_keymap": "Cursor",
+    "session": {
+        "trust_all_worktrees": true
+    },
+    "theme": {
+        "mode": "light",
+        "light": "Solarized Dark",
+        "dark": "Solarized Dark"
+    },
     "buffer_font_size": 15
 }
